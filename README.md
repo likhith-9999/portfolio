@@ -1,5 +1,7 @@
 # Likhith Reddy Chennareddy
 
+[Live portfolio](https://likhith-reddy-chennareddy.vercel.app/) • [Next.js source](https://github.com/likhith-9999/portfolio/tree/nextjs)
+
 A personal portfolio covering full-stack engineering at WaveMaker, performance improvements and technical writing.
 
 [Desktop · Light](docs/desktop-light.png) · [Desktop · Dark](docs/desktop-dark.png) · [Mobile · Light](docs/mobile-light.png) · [Mobile · Dark](docs/mobile-dark.png)
