@@ -1,6 +1,6 @@
 # Likhith Reddy Chennareddy
 
-[Live portfolio](https://likhith-reddy-chennareddy.vercel.app/) • [Next.js source](https://github.com/likhith-9999/portfolio/tree/main/src)
+[Live portfolio](https://likhithreddych.vercel.app/) • [Next.js source](https://github.com/likhith-9999/portfolio/tree/main/src)
 
 A personal portfolio covering full-stack engineering at WaveMaker, performance improvements and technical writing.
 
@@ -30,6 +30,6 @@ Next.js generates the page at build time. Only the menu and theme controls need 
 
 Run `npm run lint`, `npm run check` and `npm run build` before publishing. GitHub Actions repeats these checks on pushes and pull requests. Run `npm run format` to format the source.
 
-Import the repository into Vercel as a Next.js project. By default, metadata and the sitemap use Vercel’s production hostname. For a custom domain or another host, set `SITE_URL` to the full public HTTPS origin before building. Without either setting the URL defaults to localhost.
+Import the repository into Vercel as a Next.js project. By default, metadata and the sitemap use `likhithreddych.vercel.app` on Vercel. For a custom domain or another host, set `SITE_URL` to the full public HTTPS origin before building. Without either setting the URL defaults to localhost.
 
 The root `index.html` forwards the previous GitHub Pages address to Vercel. The original site is preserved on [backup/old-portfolio](https://github.com/likhith-9999/portfolio/tree/backup/old-portfolio).
