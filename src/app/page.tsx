@@ -68,7 +68,7 @@ export default function Home() {
           <p>Hyderabad, India</p>
           <p className="intro">{intro}</p>
           <div className="actions">
-            <Action primary href="/likhith-reddy-chennareddy.pdf">
+            <Action primary href="/Likhith_Reddy_Chennareddy.pdf">
               View résumé
             </Action>
             <Action href="#contact">Get in touch</Action>
